@@ -459,7 +459,7 @@ section{ scroll-margin-top: 80px; }
 .fp-hero .btn-outline{ color:#fff; border-color: rgba(255,255,255,.55); background: transparent; }
 .fp-hero .btn-outline:hover{ background: rgba(255,255,255,.12); border-color:#fff; color:#fff; }
 .fp-places{
-  display:grid; grid-template-columns: repeat(3, auto); justify-content:start; gap: 0 3rem;
+  display:grid; grid-template-columns: repeat(4, auto); justify-content:start; gap: 0 2.6rem;
   border-top: 1px solid var(--rule-light); padding-top:1.1rem; margin-top: clamp(1.8rem, 4vh, 3rem);
 }
 .fp-places div{ font-size:.95rem; color: var(--text-light-dim); line-height:1.4; }
